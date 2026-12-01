@@ -176,8 +176,8 @@ importers:
         specifier: ^0.24.2
         version: 0.24.2
       nvmrc:
-        specifier: ^1.2.1
-        version: 1.2.1
+        specifier: ^1.2.2
+        version: 1.2.2
 
 packages:
 
@@ -667,8 +667,8 @@ packages:
   nth-check@2.1.1:
     resolution: {integrity: sha512-lqjrjmaOoAnWfMmBPL+XNnynZh2+swxiX3WUE0s4yEHI6m+AwrK2UZOimIRl3X/4QctVqS8AiZjFqyOGrMXb/w==}
 
-  nvmrc@1.2.1:
-    resolution: {integrity: sha512-xALYoo9LCYlR/F1NXqiE8IGQEZcgJt/8mOnoRppSE4xHcNdrLjxB6XpBCAXZLYVltw+cLN34Rs7c2ZgWgHcHUQ==}
+  nvmrc@1.2.2:
+    resolution: {integrity: sha512-L5R5f9DpP5c0XXbb8Ev+F4CCwjJ+tVvHkCXvuoypwvRhc+brBrDjSCNo90rZF7pKQ/TAU24n5U7GNxpS3FJ3Sg==}
     engines: {node: ^20 || >= 22}
     hasBin: true
 
@@ -1425,7 +1425,7 @@ snapshots:
     dependencies:
       boolbase: 1.0.0
 
-  nvmrc@1.2.1: {}
+  nvmrc@1.2.2: {}
 
   pac-proxy-agent@9.1.0:
     dependencies:

@@ -13,6 +13,6 @@
     "@haasstefan/skills-lint": "^0.1.2",
     "markdown-link-check": "^3.15.0",
     "markdownlint-cli2": "^0.24.2",
-    "nvmrc": "^1.2.1"
+    "nvmrc": "^1.2.2"
   }
 }
